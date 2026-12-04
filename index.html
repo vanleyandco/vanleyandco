@@ -47,6 +47,106 @@ footer strong{color:white;letter-spacing:2px}
  section{padding:60px 7%}
  .cards,.steps{grid-template-columns:1fr}
 }
+ 
+/* VANLEY & CO. - CREATOR NETWORK */
+
+.creator-network {
+  padding: 100px 24px;
+  background: #f7f8fa;
+  color: #14243a;
+  text-align: center;
+}
+
+.creator-network .container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.creator-network .section-label {
+  color: #a88750;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.creator-network h2 {
+  max-width: 750px;
+  margin: 0 auto 22px;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+.creator-network .container > p {
+  max-width: 720px;
+  margin: 0 auto 45px;
+  color: #657184;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.creator-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 42px;
+  text-align: left;
+}
+
+.creator-card {
+  background: #fff;
+  border: 1px solid #e7eaf0;
+  border-radius: 12px;
+  padding: 32px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.creator-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(20, 36, 58, .08);
+}
+
+.creator-card h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: #14243a;
+}
+
+.creator-card p {
+  color: #657184;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.creator-network .btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #14243a;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.creator-network .btn:hover {
+  background: #a88750;
+}
+
+@media (max-width: 768px) {
+  .creator-network {
+    padding: 70px 20px;
+  }
+
+  .creator-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .creator-card {
+    padding: 26px;
+  }
+}
+
 </style>
 </head>
 <body>
